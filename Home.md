@@ -3,7 +3,7 @@
 
 ## Who is Al-banan
 
-"AI-Banan," a computer-based application, focuses on real-time translation techniques to aid deaf and hearing-impaired individuals in the Arab world in comprehending various forms of media
+"AI-Banan," a computer-based application, focuses on real-time translation techniques to aid deaf and hearing-impaired individuals in the Arab world in comprehending various forms of media [for more information] ()
 
 
 
