@@ -9,12 +9,14 @@ Befor you begin this task you must have prior knowledge of how to "Upload a vide
 ![image]()
 
 * First choose weather you want to upload a video or paste a URL
+To upload a video press "Upload Video" button
+To paste a URL press "Paste URL" button
 
 ![image]()
 
 * Then the video starts to display
 
-* Then you start listening
+* Then the program starts listening to the video
 
 * Then send streaming voice
 
