@@ -5,4 +5,4 @@
 
 
 ## Contact information
-Contact us [here](mailto:Albanan@gmail.com)
+Contact us here: [e-mail, ](mailto:Albanan@gmail.com)
