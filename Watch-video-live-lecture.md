@@ -1,18 +1,31 @@
- ![image]()
+ ## Summary
+This service enables you to upload a video ans subsequently translates the video into ArSL "Arabic Sign Language"
 
- 1. First choose weather you want to upload a video or paste a URL
+## Prerequisites
+Befor you begin this task you must have prior knowledge of how to "Upload a video" or "Paste a URL"
+
+## Steps
 
 ![image]()
 
-1. 1. then the video starts to display
+* First choose weather you want to upload a video or paste a URL
 
-1. then you start listening
+![image]()
 
-1. then send streaming voice
+* Then the video starts to display
 
-1. after that the voice transelates to ArSL "Arabic Sign Language"
+* Then you start listening
+
+* Then send streaming voice
+
+* After that the voice transelates to ArSL "Arabic Sign Language"
 
 
-1. if the listening is activated, the process repeats
+* If the listening is activated, the process repeats
 
-1. else the task ends
+* Else the task ends
+
+## Result
+After you complete this task, the video you uploaded should be translated into "ArSL".
+
+## Example
