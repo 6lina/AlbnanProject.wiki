@@ -1,6 +1,6 @@
  ![image]()
 
-1. First choose weather you want to upload a video or paste a URL
+ First choose weather you want to upload a video or paste a URL
 
 ![image]()
 
