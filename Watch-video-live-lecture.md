@@ -1,10 +1,10 @@
  ![image]()
 
- First choose weather you want to upload a video or paste a URL
+ 1. First choose weather you want to upload a video or paste a URL
 
 ![image]()
 
-1. then the video starts to display
+1. 1. then the video starts to display
 
 1. then you start listening
 
