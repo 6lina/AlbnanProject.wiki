@@ -10,6 +10,7 @@ Befor you begin this task you must have prior knowledge of how to "Upload a vide
 
 * First choose weather you want to upload a video or paste a URL
 To upload a video press "Upload Video" button
+
 To paste a URL press "Paste URL" button
 
 ![image]()
