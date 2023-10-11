@@ -11,4 +11,4 @@
 
 
 
-[Contact with us](mailto:Albanan@gmail.com)
+[Contact with us](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!)
