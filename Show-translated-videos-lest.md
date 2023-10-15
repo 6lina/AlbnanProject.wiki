@@ -1,4 +1,4 @@
-# Show translated videos lest : 
+# Show translated videos list : 
 ## Summary
 
 This service enables you to access and watch video clips that have been translated previously
