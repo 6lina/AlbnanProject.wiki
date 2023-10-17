@@ -9,4 +9,4 @@ the understanding of various forms of media, including educational videos and li
 
 [Services page:](https://github.com/6lina/AlbnanProject/wiki/Services)
 
-[Caontact page]()
+[we are here to help you page](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!)
