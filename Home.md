@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <img width="480" height="500" src="https://github.com/6lina/AlbnanProject/assets/120276705/c3083d3c-ebf6-483b-9c7b-9ea5ccb4d755">
+  <img width="380" height="400" src="https://github.com/6lina/AlbnanProject/assets/120276705/c3083d3c-ebf6-483b-9c7b-9ea5ccb4d755">
 </p>
 
 
