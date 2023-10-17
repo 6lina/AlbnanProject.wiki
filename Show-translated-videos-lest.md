@@ -6,9 +6,9 @@ This service enables you to access and watch video clips that have been translat
 ## Prerequisites
 
 ## Steps
-* click on translated videos list bottom 
+*  To access the list of translated videos, click on translated videos list button 
 
-* select translated video that you want to play 
+* To display a video, select the translated video that you want to play 
 
 ## Result 
 After you complete this task, you can open the list of translated videos and watch them at any time
