@@ -5,11 +5,11 @@
 ## Prerequisites
 
 ## Steps 
-*  start a screen record by click the screen record button 
+*  To start a screen record, click the screen record button
 
-* stop screen record
+* To stop screen record, click the stop button 
  
-* save recorded videos 
+* To save recorded videos, click the save button 
 
 ## Result 
 After you complete this task, you will be able to save the video you translated in the list of translated videos.
