@@ -9,4 +9,4 @@
 [for more information](https://github.com/6lina/AlbnanProject/wiki/Who-is-Al%E2%80%90Banan)
 
 
-![IMG_9682](https://github.com/6lina/AlbnanProject/assets/120276705/08bca4a7-2e1f-406c-8c4f-5031e9407c51)
+![IMG_3291](https://github.com/6lina/AlbnanProject/assets/120276705/c3083d3c-ebf6-483b-9c7b-9ea5ccb4d755)
