@@ -2,7 +2,7 @@
  # Welcome to Al-Banan
 
 
-<img src="https://github.com/6lina/AlbnanProject/blob/main/photo1697540379.png" width="470" height="500">
+<img src="https://github.com/6lina/AlbnanProject/blob/main/photo1697540379.png" width="480" height="500">
 
 
 "AI-Banan" a computer-based application, focuses on real-time translation techniques to aid deaf and hearing-impaired individuals in the Arab world in comprehending various forms of media 
