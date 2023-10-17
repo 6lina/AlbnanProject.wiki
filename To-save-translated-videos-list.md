@@ -2,7 +2,7 @@
 ## Summary
  This service enables you to save the video you have translated in a list so that you can refer to it and watch it
 
-## Prerequisites
+## Requisites
 
 ## Steps 
 *  To start a screen record, click the screen record button
