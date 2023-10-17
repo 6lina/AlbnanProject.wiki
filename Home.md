@@ -1,6 +1,9 @@
 
  # Welcome to Al-Banan
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/6lina/AlbnanProject/assets/120276705/c3083d3c-ebf6-483b-9c7b-9ea5ccb4d755">
+</p>
 
 ![IMG_3291](https://github.com/6lina/AlbnanProject/assets/120276705/c3083d3c-ebf6-483b-9c7b-9ea5ccb4d755)
 
