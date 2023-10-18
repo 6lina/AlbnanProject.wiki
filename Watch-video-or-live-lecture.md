@@ -6,7 +6,7 @@ Befor you begin this task you must have prior knowledge of how to "Upload a vide
 
 ## Steps
 
-![image](https://github.com/6lina/AlbnanProject/commit/d0cbb4fd7ac78dd2da4289cc9073a4c03012a008)
+![image](https://github.com/6lina/AlbnanProject/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-17%20140320.png)
 
 * First choose weather you want to upload a video or paste a URL
 
