@@ -19,3 +19,4 @@
 ##### [Watch video or live lecture](https://github.com/6lina/AlbnanProject/wiki/Watch-video-or-live-lecture)
 ##### [Show translated videos list](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list)
 ##### [To save translated video](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)
+### [4.We are here to help you!](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!)
