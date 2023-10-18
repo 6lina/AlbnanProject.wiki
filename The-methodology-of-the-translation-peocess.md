@@ -1,4 +1,4 @@
-# Translate Voice to ArSL:
+# First step: Translate Voice to ArSL
 **Start with:**
 1) Microsoft Cognitive Speech Services will convert the audio in the video into text.
 2) The text will undergo preprocessing, which includes tokenization, marking compound words, and removing punctuation marks.
@@ -8,6 +8,7 @@
 
 ***
 
+# Second step: Serch process
 The search process is a process that occurs in the background of the program and contains a Word file that has an Arabic letters, but in sign language, and each letter contains a ID number.
 
 
