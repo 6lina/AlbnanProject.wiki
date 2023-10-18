@@ -33,3 +33,5 @@ To paste a URL press "Paste URL" button
 After you complete this task, the video you uploaded should be translated into "ArSL".
 
 ## Example
+
+![image]()
