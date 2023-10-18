@@ -6,7 +6,7 @@ Befor you begin this task you must have prior knowledge of how to "Upload a vide
 
 ## Steps
 
-![image](لقطة شاشة 2023-10-17 140320.png)
+![image](https://github.com/6lina/AlbnanProject/commit/d0cbb4fd7ac78dd2da4289cc9073a4c03012a008)
 
 * First choose weather you want to upload a video or paste a URL
 
