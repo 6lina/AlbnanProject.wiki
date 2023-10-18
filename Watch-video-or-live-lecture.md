@@ -34,4 +34,6 @@ After you complete this task, the video you uploaded should be translated into "
 
 ## Example
 
-![image]()
+![image](
+![](https://github.com/6lina/AlbnanProject/blob/main/IMG_2478.jpeg)
+)
