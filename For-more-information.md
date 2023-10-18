@@ -13,3 +13,9 @@
 | 4 | [**We are here to help you!**](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) | [Common questions](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |
 |   |  | [Contact information](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |
 
+
+
+# Terms Software:
+* 
+
+
