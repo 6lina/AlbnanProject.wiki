@@ -16,6 +16,6 @@
 
 
 # Terms Software:
-* [ArSL]
+* [ArSL]: Arabic sign language.
 
 
