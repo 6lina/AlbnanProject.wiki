@@ -7,4 +7,5 @@
 |   |  | To save translated videos lest |
 |   |  | Watch video or live lecture |
 | 3 | [For more information](https://github.com/6lina/AlbnanProject/wiki/For-more-information/_edit) |  |
-| 4 | [We are here to help you!]() |  |
+| 4 | [We are here to help you!](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |  |
+|   |  |  |
