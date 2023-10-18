@@ -9,4 +9,4 @@
 | 3 | [For more information](https://github.com/6lina/AlbnanProject/wiki/For-more-information/_edit) | [Reference](https://github.com/6lina/AlbnanProject/wiki/For-more-information/_edit) |
 | 4 | [We are here to help you!](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) | [Common questions](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |
 |   |  | [Contact information](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |
-| 5 |  |  |
+
