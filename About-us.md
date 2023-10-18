@@ -2,4 +2,11 @@
 
 "Al-Banan" app helps Arab deaf individuals understand online videos by providing real-time translation into Saudi Arabic sign language. It uses Microsoft Cognitive Speech Services to convert audio into text, which is then analyzed using CAMeL tools to extract morphological features. The text is restructured to adhere to the structure of ArSL with the help of specialists. The app also supports learning videos and live virtual classes with a 3D avatar. Its main purpose is to translate online and uploaded videos into Saudi Arabic sign language in real-time, helping deaf individuals in the Arab world understand media.
 
-Our program provides the following services.[Click here to view the services page]()
+Our program provides the following services:
+
+
+
+
+
+
+[Click here to view the services page](https://github.com/6lina/AlbnanProject/wiki/Services)
