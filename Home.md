@@ -17,7 +17,7 @@
 ### [1.Home](https://github.com/6lina/AlbnanProject/wiki)
 ##### [Welcom to Al-Banan](https://github.com/6lina/AlbnanProject/wiki)
 ##### [Our Content](https://github.com/6lina/AlbnanProject/wiki)
-##### [Who is Al-banan](https://github.com/6lina/AlbnanProject/wiki/Who-is-Al%E2%80%90Banan)
+##### [Who is Al-Banan](https://github.com/6lina/AlbnanProject/wiki/Who-is-Al%E2%80%90Banan)
 ### [2.services](https://github.com/6lina/AlbnanProject/wiki/Services)
 ##### [Watch video or live lecture](https://github.com/6lina/AlbnanProject/wiki/Watch-video-or-live-lecture)
 ##### [Show translated videos list](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list)
