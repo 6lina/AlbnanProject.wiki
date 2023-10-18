@@ -5,3 +5,4 @@
 * Restructure text.
 * Search text in dictionary of Arabic sign language.
 
+
