@@ -9,6 +9,8 @@
 * To start a screen record, click the screen record button
 
 * To stop screen record, click the stop button 
+
+* The video will be saved automatically when you click on stop button 
  
 
 ## Result 
