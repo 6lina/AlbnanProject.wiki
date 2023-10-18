@@ -6,7 +6,7 @@ Befor you begin this task you must have prior knowledge of how to "Upload a vide
 
 ## Steps
 
-![image]()
+![image](لقطة شاشة 2023-10-17 140320.png)
 
 * First choose weather you want to upload a video or paste a URL
 
