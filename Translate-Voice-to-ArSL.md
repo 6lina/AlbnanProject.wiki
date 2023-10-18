@@ -10,8 +10,7 @@
 |   ---  |   ---  |     ---    |
 | 1      | Translate Voice to ArSL| Translate Voice to ArSL |
 |        |   |Translate Voice to ArSL |
-|   ---  |   ---  |     ---    |
+
 | 2      | Translate Voice to ArSL | Translate Voice to ArSL |
 |        |                         | Translate Voice to ArSL |
 |        |                         | Translate Voice to ArSL |
-|   ---  |   ---  |     ---    |
