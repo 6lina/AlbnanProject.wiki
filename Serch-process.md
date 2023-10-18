@@ -1,4 +1,4 @@
-# Translate Voice to Arabic sign language:
+# Translate Voice to ArSL:
 **Start with:**
 1) Microsoft Cognitive Speech Services will convert the audio in the video into text.
 2) The text will undergo preprocessing, which includes tokenization, marking compound words, and removing punctuation marks.
