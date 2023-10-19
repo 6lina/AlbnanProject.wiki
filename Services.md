@@ -1,11 +1,11 @@
 
 **Our program offers the following services: (Please click on the service you want)**
 
-* ### [Show translated videos](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos)
+* ### [Watch video or live lecture](https://github.com/6lina/AlbnanProject/wiki/Watch-video-or-live-lecture)
 
 * ### [To save translated videos](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)
 
-* ### [Watch video or live lecture](https://github.com/6lina/AlbnanProject/wiki/Watch-video-or-live-lecture)
+* ### [Show translated videos list ](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list)
 
 $~~~~~~~~~~~$
 
