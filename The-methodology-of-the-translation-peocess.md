@@ -20,4 +20,9 @@ each one of them has a separate file and all of them have the translation in sig
 The word or a sentence will be taken as input from the video, after specifying the text identity we will go to the word file to compare the input letter with the letter in the file, if it's true the ID number will be returned to the 3D character to be applied, and this is the case with all words and sentences, the compound word, verb and digit.
 
 
+$~~~~~~~~~~~$
 
+
+
+
+[<img align="left" width="30" height="35" src="https://github.com/6lina/AlbnanProject/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86%20(1).png">](https://github.com/6lina/AlbnanProject/wiki)
