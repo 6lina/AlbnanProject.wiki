@@ -3,7 +3,7 @@
 
 * ### [Show translated videos](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos)
 
-* ### [To save translated videos](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-videos-list)
+* ### [To save translated videos](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)
 
 * ### [Watch video or live lecture](https://github.com/6lina/AlbnanProject/wiki/Watch-video-or-live-lecture)
 
