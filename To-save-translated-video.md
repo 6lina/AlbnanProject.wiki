@@ -5,7 +5,7 @@
 ## Befor you begin this task 
 * The video must exist in both cases (uploaded or viewed online)
 
-## Steps 
+## Follow these steps 
 * To start a screen record, click the screen record button
 
 
