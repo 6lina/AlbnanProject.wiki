@@ -6,7 +6,7 @@ This service enables you to access and watch video clips that have been translat
 ## Prerequisites
 
 * You must have uploaded a video or video link
-* you must have translated and recorded it 
+* You must have translated a video and recorded it 
 
 ## Steps
 *  To access the list of translated videos, click on translated videos list button
