@@ -21,7 +21,7 @@
 After you complete this task, you will be able to see the translated video in the list of translated videos.
 
 ## Example 
-لاتنسي تحطي صور الازارير بالصورة حقت الستوب والسيف
+
 
 
 $~~~~~~~~~~~$
