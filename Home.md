@@ -22,7 +22,7 @@ The **"Al-Banan"** application provides real-time translation of online and uplo
  ### [services](https://github.com/6lina/AlbnanProject/wiki/Services)
 *  ##### [ Watch video or live lecture](https://github.com/6lina/AlbnanProject/wiki/Watch-video-or-live-lecture)
 *  ##### [ To save translated video](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)
-*  ##### [ Show translated videos list]()
+*  ##### [ Show translated videos list](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list)
  ### [For more information](https://github.com/6lina/AlbnanProject/wiki/For-more-information)
 *  ##### [ Refrence](https://github.com/6lina/AlbnanProject/wiki/For-more-information)
  ### [We are here to help you!](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!)
