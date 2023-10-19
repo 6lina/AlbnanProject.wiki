@@ -14,8 +14,9 @@ To upload a video press "Upload Video" button
 
 To paste a URL press "Paste URL" button
 
-![image]()
+
 * Then choose the video that you want
+![image](https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_02%20م.png)
 
 * Then the video starts to display
 
