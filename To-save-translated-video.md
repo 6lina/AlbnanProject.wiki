@@ -2,7 +2,7 @@
 ## Summary
  This service enables you to save the video you have translated in a list so that you can rech to it and watch it any time you want
 
-## Requirements before 
+## Befor you begin this task 
 * The video must exist in both cases (uploaded or viewed online)
 
 ## Steps 
