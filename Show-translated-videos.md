@@ -8,7 +8,11 @@ This service enables you to access and watch video clips that have been translat
 * You must have uploaded a video or video link, and it has been translated, recorded, and saved
 
 ## Steps
-*  To access the list of translated videos, click on translated videos list button 
+*  To access the list of translated videos, click on translated videos list button
+
+
+![image](https://github.com/6lina/AlbnanProject/blob/main/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20-%20PowerPoint%2004_04_45%2010_37_43%20%D9%85.png)
+ 
 
 * To display a video, select the translated video that you want to play 
 
