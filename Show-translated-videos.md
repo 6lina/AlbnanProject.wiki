@@ -9,7 +9,7 @@ This service enables you to access and watch video clips that have been translat
 * You must have uploaded a video or video link
 * You must have translated a video and recorded it 
 
-## Steps
+## Follow these steps 
 *  To access the list of translated videos, click on translated videos list button
 
 
