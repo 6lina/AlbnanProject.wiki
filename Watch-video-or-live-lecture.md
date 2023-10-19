@@ -15,6 +15,7 @@ To upload a video press "Upload Video" button
 To paste a URL press "Paste URL" button
 
 ![image]()
+* Then choose the video that you want
 
 * Then the video starts to display
 
