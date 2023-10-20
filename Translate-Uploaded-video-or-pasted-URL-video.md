@@ -8,7 +8,7 @@ you must have prior knowledge of how to "Upload a video" or "Paste a URL".
 * First choose weather you want to **upload a video** or **paste a URL of a video**.
 
 <p align="left">
-  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20231746.png">
+  <img width="650" height="350" src="https://github.com/6lina/AlbnanProject/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20231746.png">
 </p>
 
 
