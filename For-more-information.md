@@ -4,6 +4,8 @@
 
 The primary purpose of the “Al-Banan” application is to assist Arab deaf and hearing-impaired individuals by translating a wide range of videos into ArSL “Arabic Sign Language”. This aims to ensure that they can easily comprehend various forms of media content, fostering accessibility and inclusion in their online experiences.
 
+***
+
 ### Background information about Sign Language 
 
 **Different countries have their own versions of sign language**
@@ -17,6 +19,8 @@ Some Sign Languages include facial expressions, gestures and body language to co
 **Many deaf people have ‘name signs’**
 Instead of signing out the individual letters of their name, many people who communicate through sign language use a single sign to represent it.
 
+
+***
 
 
 | Page number | Page title | Tasks |
@@ -34,9 +38,13 @@ Instead of signing out the individual letters of their name, many people who com
 |   |  | [Contact information](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |
 
 
+***
+
 
 # Related tasks:
 
+
+***
 
 
 # Terms Software:
