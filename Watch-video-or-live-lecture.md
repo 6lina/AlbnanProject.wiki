@@ -30,7 +30,9 @@ After you complete this task, the video you uploaded should be translated into "
 
 ## Example
 
-![image](https://github.com/6lina/AlbnanProject/blob/main/IMG_2480.jpeg)
+[<img src="https://youtu.be/Z3fCCxRJUYQ?si=KRA3cZR4fGSBrlOd.jpg" width="600" 
+height="300"
+/>](https://youtu.be/Z3fCCxRJUYQ?si=KRA3cZR4fGSBrlOd)
 
 
 
