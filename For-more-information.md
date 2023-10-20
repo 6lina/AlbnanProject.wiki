@@ -8,15 +8,15 @@ The primary purpose of the “Al-Banan” application is to assist Arab deaf and
 
 ## Background information about Sign Language 
 
-**Different countries have their own versions of sign language**
+* **Different countries have their own versions of sign language**
 Just like spoken languages, sign language changes depending on the country you’re in.
 
 
-**Sign language uses more than just hand gestures**
+* **Sign language uses more than just hand gestures**
 Some Sign Languages include facial expressions, gestures and body language to communicate.
 
 
-**Many deaf people have ‘name signs’**
+* **Many deaf people have ‘name signs’**
 Instead of signing out the individual letters of their name, many people who communicate through sign language use a single sign to represent it.
 
 
