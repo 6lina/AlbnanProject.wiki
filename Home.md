@@ -20,9 +20,9 @@ The **"Al-Banan"** application provides real-time translation of online and uplo
 | ----------- | ---------- | ----- |
 | 1 | [**Home**](https://github.com/6lina/AlbnanProject/wiki) | [Welcome to Al-Banan](https://github.com/6lina/AlbnanProject/wiki) |
 |   |   |   |
-| 2 | [**Services**](https://github.com/6lina/AlbnanProject/wiki/Services) | [Show translated videos list](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list) |
+| 2 | [**Services**](https://github.com/6lina/AlbnanProject/wiki/Services) | [Upload a video or paste URL video](https://github.com/6lina/AlbnanProject/wiki/Upload-a-video-or-paste-URL-video)  |
 |   |  | [To save translated videos](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video) |
-|   |  | [Upload a video or paste URL video](https://github.com/6lina/AlbnanProject/wiki/Upload-a-video-or-paste-URL-video) |
+|   |  | [Show translated videos list](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list) |
 |   |   |   |
 | 3 | [**For more information**](https://github.com/6lina/AlbnanProject/wiki/For-more-information/_edit) | [Reference](https://github.com/6lina/AlbnanProject/wiki/For-more-information/_edit) |
 |  |  | [The methodology of the translation peocess](https://github.com/6lina/AlbnanProject/wiki/The-methodology-of-the-translation-peocess) |
