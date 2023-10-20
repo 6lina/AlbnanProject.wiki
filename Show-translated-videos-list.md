@@ -12,20 +12,31 @@ This service enables you to access and watch video clips that have been translat
 ## Follow these steps 
 *  To access the list of translated videos, click on translated videos list button
 
+<p align="left">
+  <img width="800" height="500" src="https://github.com/6lina/AlbnanProject/blob/main/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20-%20PowerPoint%2004_04_45%2010_37_43%20%D9%85.png">
+</p>
 
-![image](https://github.com/6lina/AlbnanProject/blob/main/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20-%20PowerPoint%2004_04_45%2010_37_43%20%D9%85.png)
- 
 
 * To display a video, select the translated video that you want to play from the list
 
-
-![image](https://github.com/6lina/AlbnanProject/blob/main/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20-%20PowerPoint%2004_04_45%2010_38_15%20%D9%85.png)
+<p align="left">
+  <img width="800" height="500" src="https://github.com/6lina/AlbnanProject/blob/main/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20-%20PowerPoint%2004_04_45%2010_38_15%20%D9%85.png">
+</p>
 
 
 ## Result 
 After you complete this task, you can open the list of translated videos and watch them at any time
 
 ## Example 
+
+<p align="left">
+  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/assets/120276705/c0790d3e-da0e-4bff-8b10-0e7ea5bd4894">
+</p>
+
+
+
+
+
 
 $~~~~~~~~~~~$
 
