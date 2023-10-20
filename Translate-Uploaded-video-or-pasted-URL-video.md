@@ -12,21 +12,24 @@ you must have prior knowledge of how to "Upload a video" or "Paste a URL"
 </p>
 
 
- ## 1. to **upload a video**
-
-*  press on "Upload Video" button
-* Then choose the video that you want
+ ## 1. To **upload a video**
+* Click on "Upload Video" button
+* Then click on "selecting videos" button and choose the video that you want
 <p align="left">
   <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_02%20م.png">
 </p>
 
+## 2. To **paste a URL of a video**
+* Click on "Watch Videos" button through URL video
+* Then paste your URL video
+* Click on "Watching Videos" button
 
-* Then the video will be translated to ArSL “Arabic Sign Language”
-* To start the translated video, press the “Select Video” button 
 <p align="left">
   <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_10%20م.png">
 </p>
 
+## 1. To start translating the video
+* Click on "Start translation" button
 
 
 ## Result
