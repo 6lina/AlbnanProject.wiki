@@ -16,6 +16,10 @@ It is a process that occurs in the background of the program and contains a Word
 * verb  
 * digit
 
+<p align="left">
+  <img width="400" height="600" src="https://github.com/6lina/AlbnanProject/blob/main/White%20Colorful%20Modern%20Timeline%20Design%20Process%20Infographic.png">
+</p>
+
 each one of them has a separate file and all of them have the translation in sign language with ID number.
 The word or a sentence will be taken as input from the video, after specifying the text identity we will go to the word file to compare the input letter with the letter in the file, if it's true the ID number will be returned to the 3D character to be applied, and this is the case with all words and sentences, the compound word, verb and digit.
 
