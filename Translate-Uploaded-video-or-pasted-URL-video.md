@@ -30,7 +30,7 @@ you must have prior knowledge of how to "Upload a video" or "Paste a URL".
 
 ## 3. To start translating the video
 * Click on "Start translation" button.
-* Then the translation will appear represented by a 3D character.
+* Then the translation will be represented by a 3D character.
 
 ## Result
 After you complete this task, the video you uploaded or the paste URL video should be translated into "ArSL".
