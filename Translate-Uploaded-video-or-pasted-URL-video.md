@@ -25,15 +25,15 @@ you must have prior knowledge of how to "Upload a video" or "Paste a URL"
 * Click on "Watching Videos" button
 
 <p align="left">
-  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_10%20م.png">
+  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20015421.png">
 </p>
 
-## 1. To start translating the video
+## 3. To start translating the video
 * Click on "Start translation" button
 
 
 ## Result
-After you complete this task, the video you uploaded should be translated into "ArSL".
+After you complete this task, the video you uploaded or the paste URL video should be translated into "ArSL".
 
 ## Example
 
