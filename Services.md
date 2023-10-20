@@ -1,7 +1,7 @@
 
 **Our program offers the following services: (Please click on the service you want)**
 
-* ### [Watch video or live lecture](https://github.com/6lina/AlbnanProject/wiki/Watch-video-or-live-lecture)
+* ### [Upload a video or paste URL video](https://github.com/6lina/AlbnanProject/wiki/Upload-a-video-or-paste-URL-video)
 
 * ### [To save translated videos](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)
 
