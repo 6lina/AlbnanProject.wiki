@@ -23,7 +23,7 @@ Instead of signing out the individual letters of their name, many people who com
 ***
 
 
-| Page number | Page title | Tasks |
+| Page number | Page title | subtitle |
 | ----------- | ---------- | ----- |
 | 1 | [**Home**](https://github.com/6lina/AlbnanProject/wiki) | [Welcome to Al-Banan](https://github.com/6lina/AlbnanProject/wiki) |
 |   |   |   |
