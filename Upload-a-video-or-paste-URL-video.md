@@ -1,5 +1,5 @@
  ## Overview 
-This service enables you to upload a video ans subsequently translates the video into ArSL "Arabic Sign Language"
+This service enables you to upload a video or paste URL of a video and then translate the video into Arabic Sign Language (ArSL).
 
 ## Before you begin this task
 you must have prior knowledge of how to "Upload a video" or "Paste a URL"
@@ -8,7 +8,7 @@ you must have prior knowledge of how to "Upload a video" or "Paste a URL"
 
 ![image](https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_38_52%20م.png)
 
-* First choose weather you want to upload a video or paste a URL
+* First choose weather you want to upload a video or paste a URL of a video
 
   To upload a video press "Upload Video" button
 
