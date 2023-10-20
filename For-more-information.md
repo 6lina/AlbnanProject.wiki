@@ -22,7 +22,9 @@ Instead of signing out the individual letters of their name, many people who com
 
 ***
 ### Elements of the interface
-
+<p align="left">
+  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20-%20PowerPoint%2004_04_45%2010_37_31%20%D9%85.png">
+</p>
 
 ***
 ### You must use..
@@ -48,4 +50,4 @@ $~~~~~~~~~~~$
 
 
 
-[<img align="left" width="30" height="35" src="https://github.com/6lina/AlbnanProject/blob/main/%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B9%D9%86%D9%88%D8%A7%D9%86%20(1).png">](https://github.com/6lina/AlbnanProject/wiki)
+[<img align="left" width="30" height="35" src="https://github.com/6lina/AlbnanProject/blob/main/msg1105144308-8785.jpg">](https://github.com/6lina/AlbnanProject/wiki)
