@@ -5,23 +5,27 @@ This service enables you to upload a video or paste URL of a video and then tran
 you must have prior knowledge of how to "Upload a video" or "Paste a URL"
 
 ## Follow these steps 
+* First choose weather you want to **upload a video** or **paste a URL of a video**
 
-![image](https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_38_52%20م.png)
-
-* First choose weather you want to upload a video or paste a URL of a video
-
-  To upload a video press "Upload Video" button
-
-  To paste a URL press "Paste URL" button
+<p align="left">
+  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20231746.png">
+</p>
 
 
+ ## 1. to **upload a video**
+
+*  press on "Upload Video" button
 * Then choose the video that you want
-![image](https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_02%20م.png)
+<p align="left">
+  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_02%20م.png">
+</p>
 
 
 * Then the video will be translated to ArSL “Arabic Sign Language”
 * To start the translated video, press the “Select Video” button 
-![image](https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_10%20م.png)
+<p align="left">
+  <img width="700" height="400" src="https://github.com/6lina/AlbnanProject/blob/main/مشروع%20التوثيق%20-%20PowerPoint%2004_04_45%2010_39_10%20م.png">
+</p>
 
 
 
