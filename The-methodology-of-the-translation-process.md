@@ -2,7 +2,7 @@
 **Start with:**
 1) Microsoft Cognitive Speech Services will convert the audio in the video into text.
 2) The text will undergo preprocessing, which includes tokenization, marking compound words, and removing punctuation marks. This process called [(Serch process).](https://github.com/6lina/AlbnanProject/wiki/The-methodology-of-the-translation-process#serch-process)
-3) CAMeL tools will be used to analyze the preprocessed text and extract its morphological features.
+3) [CAMeL tools](https://github.com/CAMeL-Lab/camel_tools#readme) will be used to analyze the preprocessed text and extract its morphological features.
 4) Based on the ArSL grammar book and with the assistance of specialists in ArSL, the analyzed text will be restructured to adhere to the structure of ArSL.
 
 
@@ -17,7 +17,7 @@ It is a process that occurs in the background of the program and contains a Word
 * digit
 
 <p align="left">
-  <img width="400" height="600" src="https://github.com/6lina/AlbnanProject/blob/main/White%20Colorful%20Modern%20Timeline%20Design%20Process%20Infographic.png">
+  <img width="400" height="650" src="https://github.com/6lina/AlbnanProject/blob/main/White%20Colorful%20Modern%20Timeline%20Design%20Process%20Infographic.png">
 </p>
 
 each one of them has a separate file and all of them have the translation in sign language with ID number.
