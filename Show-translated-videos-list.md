@@ -3,7 +3,7 @@
 
 This service enables you to access and watch video clips that have been translated previously.
 
-## Befor you begin this task
+## Before you begin this task
 
 
 * You must have uploaded a video or video link.
