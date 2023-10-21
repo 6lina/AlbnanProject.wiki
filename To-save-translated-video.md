@@ -2,7 +2,7 @@
 ## Overview 
  This service enables you to save the video you have translated in a list so that you can reach to it and watch it any time you want.
 
-## Befor you begin this task 
+## Before you begin this task 
 * The video must exist in both cases (uploaded or viewed online).
 
    [Tap here  ](https://github.com/6lina/AlbnanProject/wiki/Translate-Uploaded-video-or-pasted-URL-video)to show how to “Translate Uploaded video or pasted URL video”
