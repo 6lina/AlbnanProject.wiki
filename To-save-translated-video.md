@@ -1,6 +1,6 @@
 # To save translated video:
 ## Overview 
- This service enables you to save the video you have translated in a list so that you can rech to it and watch it any time you want.
+ This service enables you to save the video you have translated in a list so that you can reach to it and watch it any time you want.
 
 ## Befor you begin this task 
 * The video must exist in both cases (uploaded or viewed online).
