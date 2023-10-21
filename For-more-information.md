@@ -6,7 +6,7 @@ The primary purpose of the “Al-Banan” application is to assist Arab deaf and
 
 ***
 
-## important information about Sign Language 
+## Important information about Sign Language 
 
 * **Different countries have their own versions of sign language**
 Just like spoken languages, sign language changes depending on the country you’re in.
