@@ -7,9 +7,9 @@ This service enables you to access and watch video clips that have been translat
 * You must have uploaded a video or video link.
 * You must have translated a video and recorded it.
 
-   [Tap here](https://github.com/6lina/AlbnanProject/wiki/Translate-Uploaded-video-or-pasted-URL-video)to show how to “Translate Uploaded video or pasted URL video”
+   [Tap here](https://github.com/6lina/AlbnanProject/wiki/Translate-Uploaded-video-or-pasted-URL-video) to show how to “Translate Uploaded video or pasted URL video”
 
-   [Tap here](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)to show how to “To save a translated video”
+   [Tap here](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video) to show how to “To save a translated video”
 
 
 ## Follow these steps 
