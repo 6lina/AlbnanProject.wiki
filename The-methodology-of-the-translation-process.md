@@ -12,7 +12,6 @@
 It is a process that occurs in the background of the program and contains a Word file that has Arabic letters or digits, but in sign language, and each letter or digit contains an ID number.
 
 **But first, we need to define the text into:**
-* letters
 * compound word
 * verb  
 * digit
