@@ -2,11 +2,11 @@
 
 * **What is the main purpose of “Al-Banan”?**
 
-  The main purpose of “Al-Banan” is to assist deaf individuals to translate videos into ArSL “Arabic Sign Language ”.
-* **How do I start translating a video using the application?**
+  The main purpose of “Albanan” is to help the deaf and those who have hearing problems by translating videos into Arabic Sign Language (ArSL).
+
 * **Is there a limit to the length of the videos that can be translated?**
 
-  No, there is no limit to the time of the videos we translate.
+  No, there is no limit to the time of the videos.
 
 
 
