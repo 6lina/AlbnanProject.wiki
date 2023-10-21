@@ -38,29 +38,29 @@ Instead of signing out the individual letters of their name, many people who com
 
 * **Translate Uploaded video or pasted URL video**
 
-To translate a video to “ArSL”, first you choose weather you want to upload a video or past a URL video. [Tap here ](https://github.com/6lina/AlbnanProject/wiki/Translate-Uploaded-video-or-pasted-URL-video)to show the task
-To start translating the video, click on “Start translation” button 
-Then the translation will be represented by a 3D character.
+   To translate a video to “ArSL”, first you choose weather you want to upload a video or past a URL video. [Tap here ](https://github.com/6lina/AlbnanProject/wiki/Translate-Uploaded-video-or-pasted-URL-video)to show the task
+   To start translating the video, click on “Start translation” button 
+   Then the translation will be represented by a 3D character.
 
 
 
 * **Save translated video**
 
-This task is related to the previous task, since you need to have uploaded a video or pasted a URL video to enable the saving process.
+  This task is related to the previous task, since you need to have uploaded a video or pasted a URL video to enable the saving     process.
 
-After the video has been uploaded and translated, you can save the translated video.
+   After the video has been uploaded and translated, you can save the translated video.
 
-[Tap here ](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)to show how to save a translated video 
+   [Tap here ](https://github.com/6lina/AlbnanProject/wiki/To-save-translated-video)to show how to save a translated video 
 
 
 
 * **Show translated videos list**
 
-This task is related to the previous tasks, since you need to save a video to enable the watching process.
+   This task is related to the previous tasks, since you need to save a video to enable the watching process.
 
-After the video has been saved, you will be able to watch it.
+   After the video has been saved, you will be able to watch it.
 
-[Tap here ](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list) to show how to Show a translated video 
+   [Tap here ](https://github.com/6lina/AlbnanProject/wiki/Show-translated-videos-list) to show how to Show a translated video 
  
 
 
