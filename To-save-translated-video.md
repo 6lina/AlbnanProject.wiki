@@ -5,6 +5,8 @@
 ## Befor you begin this task 
 * The video must exist in both cases (uploaded or viewed online).
 
+   [Tap here  ](https://github.com/6lina/AlbnanProject/wiki/Translate-Uploaded-video-or-pasted-URL-video)to show how to “Translate Uploaded video or pasted URL video”
+
 ## Follow these steps 
 * To start a screen record, click the screen record button.
 
