@@ -7,7 +7,8 @@
 * **Is there a limit to the length of the videos that can be translated?**
 
   No, there is no limit to the time of the videos.
-
+* **Can I use the application to translate videos with multiple speakers or languages?**
+  This application only translates into Arabic sign language and yes, it can translate when there is more than one speaker.
 
 
 
