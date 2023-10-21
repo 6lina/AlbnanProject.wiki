@@ -10,8 +10,14 @@
 * **Can I use the application to translate videos with multiple speakers or languages?**
 
   This application only translates into Arabic sign language and yes, it can translate when there is more than one speaker.
+* **Are there any applications that can support the Al-Banan application?**
+    yes!! We have a partner who supports our app.
 
+    Download **"Torjoman App"** :
 
+    for [Google play](https://play.google.com/store/apps/details?id=com.mindrockets.turjoman&hl=ar&gl=US)
+
+    for [Apple Store](https://apps.apple.com/sa/app/%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D9%86/id1469663413?l=ar)
 
 ***
 
