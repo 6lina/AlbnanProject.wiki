@@ -28,5 +28,5 @@ The **"Al-Banan"** application provides real-time translation of online and uplo
 | 3 | [**For more information**](https://github.com/6lina/AlbnanProject/wiki/For-more-information) | [Reference](https://github.com/6lina/AlbnanProject/wiki/For-more-information#reference) |
 |  |  | [The methodology of the translation process](https://github.com/6lina/AlbnanProject/wiki/The-methodology-of-the-translation-process) |
 |   |   |   |
-| 4 | [**We are here to help you!**](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) | [Common questions](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |
-|   |  | [Contact information](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) |
+| 4 | [**We are here to help you!**](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!) | [Common questions](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!#common-questions) |
+|   |  | [Contact information](https://github.com/6lina/AlbnanProject/wiki/We-are-here-to-help-you!#contact-information) |
