@@ -65,6 +65,10 @@ Instead of signing out the individual letters of their name, many people who com
 
 
 ***
+## How does the translatin process work in our program?
+It works with 4 steps 
+ 
+***
 
 
 ## Terms Software:
