@@ -1,5 +1,5 @@
-# First step: Translate Voice to ArSL
-**Begin with:**
+# Translate Voice to ArSL
+**Start with:**
 1) Microsoft Cognitive Speech Services will convert the audio in the video into text.
 2) The text will undergo preprocessing, which includes tokenization, marking compound words, and removing punctuation marks. This process called [Serch process]()
 3) CAMeL tools will be used to analyze the preprocessed text and extract its morphological features.
@@ -8,7 +8,7 @@
 
 ***
 
-# Second step: Serch process
+# Serch process
 It is a process that occurs in the background of the program and contains a Word file that has Arabic letters or digits, but in sign language, and each letter or digit contains an ID number.
 
 **But first, we need to define the text into:**
