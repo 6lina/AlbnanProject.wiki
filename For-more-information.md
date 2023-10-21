@@ -66,13 +66,16 @@ Instead of signing out the individual letters of their name, many people who com
 
 ***
 ## How does the translatin process work in our program?
-It works with 4 steps 
+It works with several steps [tap here to show it.](https://github.com/6lina/AlbnanProject/wiki/The-methodology-of-the-translation-process)
  
 ***
 
 
 ## Terms Software:
-* [ArSL]: Arabic sign language.
+* **[Sign language]:** A visual language that uses hand gestures, facial expressions, and body movements to convey meaning. Different countries have their own sign languages, such as **(ArSL)** or British Sign Language (BSL).
+* **[ArSL]:** Arabic sign language.
+* **[Hearing impairment]:** It refers to individuals who have a partial or complete loss of the ability to hear. It encompasses a range of hearing disabilities, including mild, moderate, severe, and profound hearing loss. Hearing impaired individuals may rely on various assistive technologies and communication methods to interact with the world around them. 
+* **[Deaf]:** Deaf people are individuals who have a complete loss of the ability to hear, relying on alternative forms of communication and assistive technologies for interaction.
 
 
 
