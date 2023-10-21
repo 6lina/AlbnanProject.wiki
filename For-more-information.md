@@ -19,6 +19,10 @@ Some Sign Languages include facial expressions, gestures and body language to co
 * **Many deaf people have ‘name signs’**
 Instead of signing out the individual letters of their name, many people who communicate through sign language use a single sign to represent it.
 
+***
+## You must use..
+
+* your uplouded video must be in MP4 , AVI ,webM
 
 ***
 ## Elements of the interface
@@ -27,12 +31,6 @@ Instead of signing out the individual letters of their name, many people who com
 </p>
 
 ***
-## You must use..
-
-* your uplouded video must be in MP4 , AVI ,webM
- 
-***
-
 
 ## Related tasks:
 
